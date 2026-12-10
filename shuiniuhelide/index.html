@@ -1,0 +1,970 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水牛河里的血水直流_水牛河生态纪实_河流保护与水文观察</title>
+<meta name="description" content="水牛河里的血水直流生态纪实专题：记录水牛河水质变化、河流保护行动、水文观察数据与沿岸居民生活，提供河流生态修复与公众参与的一手资讯。">
+<meta name="keywords" content="水牛河里的血水直流,水牛河,河流生态,水质监测,河流保护">
+<meta name="author" content="水牛河生态观察站">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-deep:#134b5f;
+  --accent:#d1495b;
+  --accent-soft:#f2c6cc;
+  --sand:#e8f1f4;
+  --ink:#1c2a30;
+  --ink-soft:#4a5d66;
+  --line:#cfdee4;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(19,75,95,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--white);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.6vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1140px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+/* 顶部导航 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.62em;height:.62em;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.nav-links{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:inline-block;padding:.42rem .7rem;border-radius:8px;color:var(--ink-soft);font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--sand);color:var(--brand-deep);text-decoration:none}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.search-btn,.menu-btn,.top-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--brand-deep);
+  border-radius:10px;padding:.42rem .7rem;cursor:pointer;font-size:.92rem;font-family:inherit;
+  transition:background .2s,border-color .2s,color .2s;
+}
+.search-btn:hover,.search-btn:focus-visible,.top-btn:hover,.top-btn:focus-visible{background:var(--sand);border-color:var(--brand)}
+.menu-btn{display:none}
+/* 搜索面板 */
+.search-panel{
+  display:none;padding:.8rem 0 1rem;border-bottom:1px solid var(--line);background:var(--sand);
+}
+.search-panel.open{display:block}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.search-row input{
+  flex:1 1 240px;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:1rem;font-family:inherit;
+}
+.search-row input:focus{outline:2px solid var(--brand);outline-offset:1px}
+.filter-tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.7rem}
+.tag-btn{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;padding:.3rem .8rem;
+  font-size:.85rem;cursor:pointer;color:var(--ink-soft);font-family:inherit;transition:all .2s;
+}
+.tag-btn:hover,.tag-btn:focus-visible{border-color:var(--brand);color:var(--brand-deep)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-empty{color:var(--ink-soft);font-size:.92rem;margin-top:.5rem;display:none}
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#123f50 0%,#1f6f8b 55%,#2e8fa8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1437482078695-73f5ca6c96e2?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  opacity:.22;mix-blend-mode:luminosity;
+}
+.hero .container{position:relative;z-index:1;padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.6rem,6vw,4.5rem)}
+.hero .eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.22rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.14rem);max-width:56ch;color:#e6f3f7}
+.hero-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1rem;margin-top:2rem;max-width:720px}
+.hero-stats div{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:.9rem 1rem}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats span{font-size:.85rem;color:#d3e9f0}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:10px;font-weight:600;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;font-family:inherit;cursor:pointer;border:0;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(209,73,91,.32)}
+.btn-primary:hover,.btn-primary:focus-visible{background:#b93b4d;transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.16);text-decoration:none;color:#fff}
+/* 通用 section */
+section{padding:clamp(2.6rem,5.5vw,4.2rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head .kicker{color:var(--accent);font-weight:700;letter-spacing:2px;font-size:.82rem;text-transform:uppercase}
+.section-head p{color:var(--ink-soft)}
+.bg-sand{background:var(--sand)}
+.bg-soft{background:#f7fbfc}
+/* 数据卡 */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:var(--shadow);transition:transform .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);border-color:var(--brand)}
+.card .num{font-size:1.9rem;font-weight:800;color:var(--brand-deep)}
+.card .num small{font-size:.9rem;font-weight:600;color:var(--accent);margin-left:.2rem}
+.card p{color:var(--ink-soft);font-size:.94rem;margin:.4rem 0 0}
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;border-left:3px solid var(--brand);position:relative}
+.timeline li{position:relative;padding:0 0 1.7rem 1.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:-9px;top:.45em;width:14px;height:14px;border-radius:50%;
+  background:var(--white);border:3px solid var(--accent);
+}
+.timeline time{display:block;font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+.timeline h3{margin:.15rem 0 .3rem}
+.timeline p{color:var(--ink-soft);font-size:.95rem;margin:0}
+/* 文章列表 */
+.articles{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.article{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.article:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(19,75,95,.16)}
+.article figure{margin:0;overflow:hidden;aspect-ratio:16/9;background:var(--sand)}
+.article img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.article:hover img{transform:scale(1.05)}
+.article-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.article-body .cat{font-size:.76rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+.article-body h3{margin:.25rem 0 .5rem}
+.article-body p{font-size:.93rem;color:var(--ink-soft);flex:1}
+.article-meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--ink-soft);margin-top:.6rem;gap:.6rem;flex-wrap:wrap}
+.mini-actions{display:flex;gap:.45rem}
+.mini-actions button{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;padding:.22rem .6rem;
+  font-size:.8rem;cursor:pointer;color:var(--ink-soft);font-family:inherit;transition:all .2s;
+}
+.mini-actions button:hover,.mini-actions button:focus-visible{border-color:var(--brand);color:var(--brand-deep)}
+.mini-actions button.liked{background:var(--accent-soft);border-color:var(--accent);color:#a02a3b}
+.mini-actions button.saved{background:#d9eef3;border-color:var(--brand);color:var(--brand-deep)}
+.hidden-card{display:none!important}
+/* FAQ */
+.faq{max-width:820px}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--white);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:600;font-family:inherit;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:700}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+/* 评论 */
+.comment-box{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.comment-count{font-size:.9rem;color:var(--ink-soft);margin-bottom:.8rem}
+.comment{
+  border-top:1px dashed var(--line);padding:.9rem 0;font-size:.94rem;
+}
+.comment:first-of-type{border-top:0}
+.comment strong{color:var(--brand-deep)}
+.comment time{font-size:.78rem;color:var(--ink-soft);margin-left:.5rem}
+.comment p{margin:.3rem 0 0;color:var(--ink-soft)}
+.comment-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.comment-form input{
+  flex:1 1 200px;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.95rem;
+}
+.comment-form input:focus{outline:2px solid var(--brand);outline-offset:1px}
+/* 表单/行动 */
+.cta-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+@media(max-width:880px){.cta-grid{grid-template-columns:1fr}}
+.join-form{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.join-form label{display:block;font-size:.85rem;color:var(--ink-soft);margin:.7rem 0 .25rem}
+.join-form input,.join-form select{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.95rem;
+}
+.join-form input:focus,.join-form select:focus{outline:2px solid var(--brand);outline-offset:1px}
+.join-form .btn-primary{margin-top:1rem;width:100%}
+.form-msg{font-size:.88rem;color:var(--brand-deep);margin-top:.6rem;display:none}
+.photo-wrap{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+/* 页脚 */
+footer{background:var(--brand-deep);color:#cfe6ec;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+@media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.footer-grid{grid-template-columns:1fr}}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.45rem;font-size:.92rem}
+footer a{color:#bfdde6}
+footer a:hover,footer a:focus{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.18);margin-top:2rem;padding-top:1.2rem;font-size:.85rem;color:#a9cbd5;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:60;
+  background:var(--brand);color:#fff;border:0;border-radius:50%;width:46px;height:46px;font-size:1.1rem;
+  cursor:pointer;box-shadow:0 8px 22px rgba(19,75,95,.35);display:none;font-family:inherit;
+}
+.to-top.show{display:block}
+.to-top:hover,.to-top:focus-visible{background:var(--accent)}
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:82px;transform:translateX(-50%) translateY(20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(19,42,52,.6);display:none;align-items:center;justify-content:center;z-index:90;padding:1rem;
+}
+.modal.open{display:flex}
+.modal-card{background:var(--white);border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem;position:relative;max-height:86vh;overflow:auto}
+.modal-card h3{margin-top:0}
+.modal-card p{color:var(--ink-soft);font-size:.94rem}
+.modal-close{position:absolute;right:.8rem;top:.6rem;background:transparent;border:0;font-size:1.4rem;cursor:pointer;color:var(--ink-soft);font-family:inherit}
+.modal-close:hover{color:var(--accent)}
+/* 进度条装饰 */
+.water-bar{height:7px;border-radius:999px;background:#d9eef3;overflow:hidden;margin-top:.6rem}
+.water-bar span{display:block;height:100%;background:linear-gradient(90deg,var(--brand),var(--accent));border-radius:999px}
+/* 移动导航 */
+@media(max-width:860px){
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;background:var(--white);
+    flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 24px rgba(19,75,95,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .6rem;font-size:1rem;border-radius:10px}
+  .menu-btn{display:inline-block}
+  .topbar{position:sticky}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="topbar">
+  <div class="container">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top" aria-label="水牛河里的血水直流 主页"><span class="dot" aria-hidden="true"></span>水牛河里的血水直流</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#observe">水文观察</a></li>
+        <li><a href="#timeline">事件脉络</a></li>
+        <li><a href="#stories">生态纪实</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">参与守护</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="search-btn" id="searchToggle" aria-expanded="false" aria-controls="searchPanel">搜索</button>
+        <button class="menu-btn" id="menuToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+      </div>
+    </nav>
+    <div class="search-panel" id="searchPanel">
+      <div class="search-row">
+        <label class="skip" for="searchInput">搜索站内内容</label>
+        <input id="searchInput" type="search" placeholder="输入关键词，如：水质、河岸、巡河" autocomplete="off">
+        <button class="top-btn" id="searchClear" type="button">清空</button>
+      </div>
+      <div class="filter-tags" id="filterTags">
+        <button class="tag-btn active" data-cat="all" type="button">全部</button>
+        <button class="tag-btn" data-cat="水质" type="button">水质</button>
+        <button class="tag-btn" data-cat="河岸" type="button">河岸</button>
+        <button class="tag-btn" data-cat="巡河" type="button">巡河</button>
+        <button class="tag-btn" data-cat="公众" type="button">公众</button>
+      </div>
+      <p class="search-empty" id="searchEmpty">没有匹配的文章，换个关键词试试。</p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container">
+      <span class="eyebrow">水牛河生态观察站 · 2026 年度纪实</span>
+      <h1 id="heroTitle">水牛河里的血水直流：一条河流的生态记录与守护行动</h1>
+      <p class="lead">“水牛河里的血水直流”最初来自沿岸居民的共同记忆，也成为我们持续观察水牛河的起点。我们沿河取样、走访村落、记录水文变化，用可核查的观察笔记和公开数据，讲述这条河流的真实状态，并推动更透明的河流保护。</p>
+      <div class="hero-stats">
+        <div><strong>18.6 km</strong><span>水牛河全程观察河段</span></div>
+        <div><strong>27 处</strong><span>常规水质采样点</span></div>
+        <div><strong>142 次</strong><span>2026 年巡河记录</span></div>
+        <div><strong>3,200+</strong><span>参与公众守护的志愿者</span></div>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#observe">查看观察数据</a>
+        <a class="btn btn-ghost" href="#join">加入巡河行动</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 水文观察 -->
+  <section id="observe" class="bg-soft" aria-labelledby="observeTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Hydrology Watch</span>
+        <h2 id="observeTitle">水文观察：用可复核的数据理解水牛河</h2>
+        <p>我们把“水牛河里的血水直流”理解为一次需要被认真对待的生态信号。围绕水牛河上游、中游、下游三个区段，观察站按月度记录浊度、溶解氧、氨氮与河岸带完整度，所有指标均附采样时间与位置说明，便于公众对照阅读。</p>
+      </div>
+      <div class="grid-cards">
+        <div class="card">
+          <div class="num">4.8<small>mg/L</small></div>
+          <h3>中游溶解氧</h3>
+          <div class="water-bar"><span style="width:62%"></span></div>
+          <p>较上一观察周期回升 0.6，说明中游浅滩复氧条件正在改善；但仍需关注雨季初期的瞬时波动。</p>
+        </div>
+        <div class="card">
+          <div class="num">0.32<small>mg/L</small></div>
+          <h3>氨氮浓度均值</h3>
+          <div class="water-bar"><span style="width:41%"></span></div>
+          <p>下游汇水段氨氮读数维持低位，沿岸排污口整治与水牛河湿地缓冲带同步推进。</p>
+        </div>
+        <div class="card">
+          <div class="num">73<small>%</small></div>
+          <h3>河岸带完整度</h3>
+          <div class="water-bar"><span style="width:73%"></span></div>
+          <p>自然岸线比例提升，水牛河两岸原生灌木与挺水植物覆盖率稳步恢复，为底栖生物提供栖息空间。</p>
+        </div>
+        <div class="card">
+          <div class="num">11<small>种</small></div>
+          <h3>指示性水生生物</h3>
+          <div class="water-bar"><span style="width:55%"></span></div>
+          <p>水牛河现记录到蜉蝣、石蛾等敏感类群，是判断水质长期向好的重要生物指标之一。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 事件脉络 -->
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Timeline</span>
+        <h2 id="timelineTitle">事件脉络：从一句描述到持续的生态行动</h2>
+        <p>“水牛河里的血水直流”这一形容在 2026 年被多次提及，我们按时间顺序整理出与水牛河生态相关的关键节点，记录公众关注如何一步步转化为巡河、监测与修复行动。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-02-11">2026 年 2 月 11 日</time>
+          <h3>村民回忆被系统记录</h3>
+          <p>观察站走访水牛河沿岸三个自然村，整理出 46 份口述记录，其中多次出现对河流颜色变化的朴素描述，成为后续监测点位布设的重要线索。</p>
+        </li>
+        <li>
+          <time datetime="2026-04-06">2026 年 4 月 6 日</time>
+          <h3>春季首轮全河段采样</h3>
+          <p>沿水牛河布设 27 个采样点，完成首轮浊度、溶解氧与氨氮检测，形成年度基线数据，并向沿岸社区公开简报。</p>
+        </li>
+        <li>
+          <time datetime="2026-07-19">2026 年 7 月 19 日</time>
+          <h3>雨季巡河志愿队成立</h3>
+          <p>由居民、教师与高校学生组成的巡河志愿队开始每周记录水牛河水位与漂浮物情况，累计提交 142 次巡河记录。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-28">2026 年 9 月 28 日</time>
+          <h3>河岸缓冲带修复启动</h3>
+          <p>中游 2.4 公里河段完成原生植物补植，水牛河岸带完整度由 61% 提升至 73%，并设置生态观察标识牌。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+          <h3>年度公众开放观察日</h3>
+          <p>开放 6 处观察点位，向公众介绍水牛河水质检测流程，超过 800 名市民参与现场体验与河道清理。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 生态纪实文章 -->
+  <section id="stories" class="bg-sand" aria-labelledby="storiesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Field Notes</span>
+        <h2 id="storiesTitle">生态纪实：水牛河沿岸的日常与改变</h2>
+        <p>以下纪实文章由观察站编辑与志愿者共同完成，覆盖水质、河岸、巡河与公众参与四类主题。你可以使用上方搜索与标签筛选快速找到关注的内容。</p>
+      </div>
+      <div class="articles" id="articleGrid">
+
+        <article class="article" data-cat="水质" data-keywords="水质 水牛河 采样 溶解氧">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=60" alt="水牛河浅滩水质采样点，志愿者正在记录河水溶解氧读数" loading="lazy">
+          </figure>
+          <div class="article-body">
+            <span class="cat">水质观察</span>
+            <h3>水牛河采样日记：在浅滩读懂一河水的呼吸</h3>
+            <p>清晨六点的水牛河浅滩，溶解氧读数往往比正午更稳定。观察站把采样时间固定在潮汐间隙，记录下溶解氧、浊度与水温的对应变化，为判断“水牛河里的血水直流”所指向的生态压力提供基础数据。</p>
+            <div class="article-meta">
+              <span>2026-10-08 · 观察站编辑组</span>
+              <div class="mini-actions">
+                <button type="button" class="like-btn" aria-pressed="false">赞 <span class="like-num">128</span></button>
+                <button type="button" class="save-btn" aria-pressed="false">收藏</button>
+                <button type="button" class="copy-btn">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="河岸" data-keywords="河岸 缓冲带 植物 水牛河">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=60" alt="水牛河沿岸补植的原生灌木与挺水植物形成河岸缓冲带" loading="lazy">
+          </figure>
+          <div class="article-body">
+            <span class="cat">河岸修复</span>
+            <h3>缓冲带补植三个月：水牛河岸重新长出层次</h3>
+            <p>中游 2.4 公里河段完成补植后，挺水植物与原生灌木形成了第一道缓冲。监测显示，降雨初期的泥沙入河量明显下降，水牛河岸带完整度提升至 73%，为底栖生物提供了更稳定的栖息环境。</p>
+            <div class="article-meta">
+              <span>2026-09-30 · 河岸修复小组</span>
+              <div class="mini-actions">
+                <button type="button" class="like-btn" aria-pressed="false">赞 <span class="like-num">96</span></button>
+                <button type="button" class="save-btn" aria-pressed="false">收藏</button>
+                <button type="button" class="copy-btn">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="巡河" data-keywords="巡河 志愿 水位 漂浮物">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=60" alt="巡河志愿者沿水牛河步道记录水位与漂浮物情况" loading="lazy">
+          </figure>
+          <div class="article-body">
+            <span class="cat">巡河记录</span>
+            <h3>每周一次的巡河：142 份记录里的水牛河细节</h3>
+            <p>巡河志愿队把水位刻度、漂浮物聚集区域与河岸垃圾类型逐项记录。142 次巡河记录拼出了水牛河在雨季与旱季的两种面貌，也让更多沿岸居民开始主动报告异常情况。</p>
+            <div class="article-meta">
+              <span>2026-11-02 · 巡河志愿队</span>
+              <div class="mini-actions">
+                <button type="button" class="like-btn" aria-pressed="false">赞 <span class="like-num">164</span></button>
+                <button type="button" class="save-btn" aria-pressed="false">收藏</button>
+                <button type="button" class="copy-btn">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="公众" data-keywords="公众 开放日 科普 水牛河">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=60" alt="公众开放日现场，市民在水牛河边学习水质检测方法" loading="lazy">
+          </figure>
+          <div class="article-body">
+            <span class="cat">公众参与</span>
+            <h3>开放观察日：市民第一次亲手测水牛河的水</h3>
+            <p>在年度公众开放观察日上，超过 800 名市民参与水牛河水质检测体验。从取水、比色到记录读数，参与者第一次直观理解河流监测的流程，也更愿意在日常生活中减少对河道的负担。</p>
+            <div class="article-meta">
+              <span>2026-11-16 · 公众教育组</span>
+              <div class="mini-actions">
+                <button type="button" class="like-btn" aria-pressed="false">赞 <span class="like-num">212</span></button>
+                <button type="button" class="save-btn" aria-pressed="false">收藏</button>
+                <button type="button" class="copy-btn">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="水质" data-keywords="水质 氨氮 排污口 湿地">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=60" alt="水牛河下游湿地区域，水流经过缓冲带后进入主河道" loading="lazy">
+          </figure>
+          <div class="article-body">
+            <span class="cat">水质观察</span>
+            <h3>下游湿地缓冲：氨氮读数下降背后的慢功夫</h3>
+            <p>下游汇水段通过湿地缓冲带削减入河污染物，氨氮浓度均值维持在 0.32 mg/L。观察站提醒，单次读数不能代表长期趋势，仍需按月连续采样，才能判断水牛河生态修复的真实效果。</p>
+            <div class="article-meta">
+              <span>2026-10-22 · 观察站编辑组</span>
+              <div class="mini-actions">
+                <button type="button" class="like-btn" aria-pressed="false">赞 <span class="like-num">87</span></button>
+                <button type="button" class="save-btn" aria-pressed="false">收藏</button>
+                <button type="button" class="copy-btn">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="河岸" data-keywords="河岸 步道 社区 水牛河">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=60" alt="水牛河沿岸社区步道，居民在河边散步并观察河道" loading="lazy">
+          </figure>
+          <div class="article-body">
+            <span class="cat">河岸修复</span>
+            <h3>从河岸步道到社区共管：水牛河边的邻里新习惯</h3>
+            <p>沿岸社区把河岸步道维护纳入日常共管清单，居民自发组成清洁小队，在散步时顺手记录河道状况。水牛河的改变不仅发生在水里，也发生在人与河之间的距离上。</p>
+            <div class="article-meta">
+              <span>2026-08-14 · 社区联络组</span>
+              <div class="mini-actions">
+                <button type="button" class="like-btn" aria-pressed="false">赞 <span class="like-num">143</span></button>
+                <button type="button" class="save-btn" aria-pressed="false">收藏</button>
+                <button type="button" class="copy-btn">复制链接</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="search-empty" id="gridEmpty" style="display:none;margin-top:1.2rem;color:var(--ink-soft)">当前筛选条件下暂无文章，请尝试其他标签或关键词。</p>
+    </div>
+  </section>
+
+  <!-- 深度解读 -->
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Insight</span>
+        <h2 id="insightTitle">深度解读：为什么一句话值得被长期记录</h2>
+        <p>“水牛河里的血水直流”并不是一个孤立的表述，它提醒我们，河流的变化往往先被生活在其周围的人感知。观察站从三个角度持续解读水牛河的生态信号。</p>
+      </div>
+      <div class="grid-cards">
+        <div class="card">
+          <h3>颜色之外，读指标</h3>
+          <p>河水的视觉变化可能来自泥沙、藻类或悬浮物，单一现象无法直接下结论。观察站通过浊度、溶解氧与氨氮的联合读数，避免以单一观感判断水牛河的整体状况。</p>
+        </div>
+        <div class="card">
+          <h3>从点到段，看趋势</h3>
+          <p>27 个采样点覆盖水牛河上游、中游与下游，观察站更关注连续月份的变化趋势，而非某一次异常读数，以减少偶发因素带来的误判。</p>
+        </div>
+        <div class="card">
+          <h3>让公众读得懂</h3>
+          <p>所有观察简报都以通俗语言呈现，并附采样说明。我们相信，只有当沿岸居民能读懂数据，水牛河的保护才会真正变成一件可持续的日常事务。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-soft" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见问答：关于水牛河观察与参与</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">观察站如何确定水牛河的采样点位？</button>
+          <div class="faq-a"><p>采样点结合河段形态、支流汇入口与沿岸社区分布确定，共设 27 处常规点位。上游侧重背景值，中游关注浅滩复氧，下游重点记录汇水段与湿地缓冲带的变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">“水牛河里的血水直流”是否代表水质出现严重问题？</button>
+          <div class="faq-a"><p>这一表述是沿岸居民对河流变化的一种直观描述，观察站将其视为需要核查的线索。判断水质需要结合浊度、溶解氧、氨氮等多项指标与连续监测数据，不能仅凭单一观感下结论。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">普通居民可以参与哪些巡河工作？</button>
+          <div class="faq-a"><p>可以报名参加每周巡河，记录水位、漂浮物与河岸垃圾情况；也可在公众开放日体验水质检测。所有记录会由观察站统一整理并公开简报。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">观察数据多久更新一次？</button>
+          <div class="faq-a"><p>常规采样按月进行，季度汇总一次趋势简报，年度发布完整观察报告。雨季会根据水位情况增加临时采样频次。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何报告水牛河的异常情况？</button>
+          <div class="faq-a"><p>可通过参与守护表单留下联系方式与发现位置，观察站会在两个工作日内回访核实，并视情况安排现场采样。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论 -->
+  <section id="discuss" aria-labelledby="discussTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Discussion</span>
+        <h2 id="discussTitle">读者留言：一起说说你看到的水牛河</h2>
+        <p>欢迎留下你对水牛河的观察与建议。留言会先在前端展示，观察站编辑会定期整理并回应典型问题。</p>
+      </div>
+      <div class="comment-box">
+        <div class="comment-count">当前展示 <span id="commentCount">3</span> 条留言</div>
+        <div id="commentList">
+          <div class="comment"><strong>沿岸居民 · 林先生</strong><time datetime="2026-11-20">2026-11-20</time><p>小时候常在水牛河边玩，这几年明显看到河岸植物多了，散步时也更愿意停下来看看水。</p></div>
+          <div class="comment"><strong>巡河志愿者 · 周女士</strong><time datetime="2026-11-22">2026-11-22</time><p>每周巡河记录其实很琐碎，但连着看几个月的数据，确实能发现水牛河的变化规律。</p></div>
+          <div class="comment"><strong>高校学生 · 陈同学</strong><time datetime="2026-11-25">2026-11-25</time><p>开放日第一次亲手测水质，才知道一条河的健康要被拆成这么多指标来看。</p></div>
+        </div>
+        <button class="top-btn" id="commentToggle" type="button" aria-expanded="true" style="margin-top:.6rem">收起留言</button>
+        <form class="comment-form" id="commentForm">
+          <label class="skip" for="commentName">你的昵称</label>
+          <input id="commentName" type="text" placeholder="你的昵称" required maxlength="20">
+          <label class="skip" for="commentText">留言内容</label>
+          <input id="commentText" type="text" placeholder="写下你对水牛河的观察" required maxlength="120">
+          <button class="btn btn-primary" type="submit">发布留言</button>
+        </form>
+        <p class="form-msg" id="commentMsg">留言已发布，感谢你的参与。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 参与守护 -->
+  <section id="join" class="bg-sand" aria-labelledby="joinTitle">
+    <div class="container cta-grid">
+      <div>
+        <span class="kicker" style="color:var(--accent);font-weight:700;letter-spacing:2px;font-size:.82rem">JOIN US</span>
+        <h2 id="joinTitle">参与守护：让水牛河被更多人认真看见</h2>
+        <p>无论你是沿岸居民、学生，还是关注河流生态的普通市民，都可以加入水牛河守护行动。你可以报名巡河、参与采样协助、在社区分享观察简报，或仅提交一条你看到的河道线索。</p>
+        <p>观察站每季度会向参与者发送水牛河观察简报，说明采样结果、修复进展与下一阶段计划。我们相信，持续的关注本身就是河流修复的一部分。</p>
+        <div class="photo-wrap" style="margin-top:1.4rem">
+          <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=1000&q=60" alt="水牛河沿岸树林与河面，志愿者在河岸开展生态观察" loading="lazy">
+        </div>
+      </div>
+      <form class="join-form" id="joinForm">
+        <h3 style="margin-top:0">报名参与水牛河守护</h3>
+        <label for="joinName">称呼</label>
+        <input id="joinName" type="text" placeholder="请输入你的称呼" required maxlength="20">
+        <label for="joinType">参与方式</label>
+        <select id="joinType">
+          <option>每周巡河志愿队</option>
+          <option>水质采样协助</option>
+          <option>社区观察简报分享</option>
+          <option>提交河道异常线索</option>
+        </select>
+        <label for="joinContact">联系方式</label>
+        <input id="joinContact" type="text" placeholder="手机或邮箱" required maxlength="40">
+        <button class="btn btn-primary" type="submit">提交报名</button>
+        <p class="form-msg" id="joinMsg">报名已收到，我们会在两个工作日内与你联系。</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>水牛河里的血水直流</h3>
+        <p style="font-size:.92rem">水牛河生态观察站持续记录水牛河的水文、河岸与公众参与情况，用可核查的观察简报讲述河流故事，推动更透明的河流保护。</p>
+      </div>
+      <div>
+        <h3>观察板块</h3>
+        <ul>
+          <li><a href="#observe">水文观察</a></li>
+          <li><a href="#timeline">事件脉络</a></li>
+          <li><a href="#stories">生态纪实</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与入口</h3>
+        <ul>
+          <li><a href="#join">报名巡河</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#discuss">读者留言</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：observe@shuiniuhe.org</li>
+          <li>观察站开放时间：周二至周六</li>
+          <li>河道异常线索：通过参与表单提交</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 水牛河生态观察站 · 本站内容为生态纪实与观察记录</span>
+      <span><button class="top-btn" id="shareBtn" type="button">分享本页</button></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="shareClose" type="button" aria-label="关闭">×</button>
+    <h3 id="shareTitle">分享水牛河观察页面</h3>
+    <p>你可以复制页面链接，分享给关注水牛河生态的朋友，或邀请他们一起参与巡河与采样协助。</p>
+    <p style="word-break:break-all;background:var(--sand);padding:.7rem;border-radius:10px" id="shareUrl"></p>
+    <button class="btn btn-primary" id="shareCopy" type="button">复制链接</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"水牛河里的血水直流",
+  "alternateName":"水牛河生态观察站",
+  "url":"https://www.shuiniuhe.org/",
+  "description":"水牛河生态观察站记录水牛河水质、河岸与巡河行动，发布水文观察数据与生态纪实。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"水牛河生态观察站"
+  },
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"观察站如何确定水牛河的采样点位？","acceptedAnswer":{"@type":"Answer","text":"采样点结合河段形态、支流汇入口与沿岸社区分布确定，共设 27 处常规点位，分别覆盖上游、中游与下游。"}},
+    {"@type":"Question","name":"“水牛河里的血水直流”是否代表水质出现严重问题？","acceptedAnswer":{"@type":"Answer","text":"这一表述是沿岸居民对河流变化的直观描述，判断水质需要结合浊度、溶解氧、氨氮等多项指标与连续监测数据。"}},
+    {"@type":"Question","name":"普通居民可以参与哪些巡河工作？","acceptedAnswer":{"@type":"Answer","text":"可报名每周巡河，记录水位、漂浮物与河岸垃圾情况，也可在公众开放日体验水质检测。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '收起' : '菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '菜单';
+    }
+  });
+
+  /* 搜索面板 */
+  var searchToggle = document.getElementById('searchToggle');
+  var searchPanel = document.getElementById('searchPanel');
+  var searchInput = document.getElementById('searchInput');
+  var searchClear = document.getElementById('searchClear');
+  var searchEmpty = document.getElementById('searchEmpty');
+  var gridEmpty = document.getElementById('gridEmpty');
+  var articleGrid = document.getElementById('articleGrid');
+  var articles = Array.prototype.slice.call(articleGrid.querySelectorAll('.article'));
+  var currentCat = 'all';
+
+  searchToggle.addEventListener('click', function(){
+    var open = searchPanel.classList.toggle('open');
+    searchToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if(open){ searchInput.focus(); }
+  });
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    articles.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentCat === 'all' || cat === currentCat);
+      var matchText = (q === '' || kw.indexOf(q) > -1 || text.indexOf(q) > -1);
+      if(matchCat && matchText){
+        card.classList.remove('hidden-card');
+        shown++;
+      } else {
+        card.classList.add('hidden-card');
+      }
+    });
+    searchEmpty.style.display = (shown === 0 && q !== '') ? 'block' : 'none';
+    gridEmpty.style.display = (shown === 0) ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  searchClear.addEventListener('click', function(){
+    searchInput.value = '';
+    currentCat = 'all';
+    document.querySelectorAll('.tag-btn').forEach(function(b){
+      b.classList.toggle('active', b.getAttribute('data-cat') === 'all');
+    });
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* 标签筛选 */
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentCat = btn.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* 点赞、收藏、复制 */
+  articleGrid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    if(btn.classList.contains('like-btn')){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        numEl.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        showToast('已取消点赞');
+      } else {
+        numEl.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        showToast('感谢你的点赞支持');
+      }
+    } else if(btn.classList.contains('save-btn')){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      btn.classList.toggle('saved', !saved);
+      btn.textContent = saved ? '收藏' : '已收藏';
+      showToast(saved ? '已取消收藏' : '已加入收藏');
+    } else if(btn.classList.contains('copy-btn')){
+      var card = btn.closest('.article');
+      var title = card.querySelector('h3').textContent;
+      var link = window.location.origin + window.location.pathname + '#' + card.getAttribute('id');
+      if(!card.id){
+        link = window.location.href.split('#')[0] + '#' + encodeURIComponent(title);
+      }
+      copyText(link, '文章链接已复制');
+    }
+  });
+
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(okMsg);
+      }).catch(function(){
+        fallbackCopy(text, okMsg);
+      });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast(okMsg); }
+    catch(err){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 评论展开/收起 + 发布 */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentList = document.getElementById('commentList');
+  var commentCount = document.getElementById('commentCount');
+  commentToggle.addEventListener('click', function(){
+    var hidden = commentList.style.display === 'none';
+    commentList.style.display = hidden ? '' : 'none';
+    commentToggle.textContent = hidden ? '收起留言' : '展开留言';
+    commentToggle.setAttribute('aria-expanded', hidden ? 'true' : 'false');
+  });
+
+  var commentForm = document.getElementById('commentForm');
+  var commentMsg = document.getElementById('commentMsg');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('commentName').value.trim();
+    var text = document.getElementById('commentText').value.trim();
+    if(!name || !text){ return; }
+    var wrap = document.createElement('div');
+    wrap.className = 'comment';
+    var strong = document.createElement('strong');
+    strong.textContent = name;
+    var time = document.createElement('time');
+    time.textContent = '刚刚';
+    var p = document.createElement('p');
+    p.textContent = text;
+    wrap.appendChild(strong);
+    wrap.appendChild(time);
+    wrap.appendChild(p);
+    commentList.appendChild(wrap);
+    commentList.style.display = '';
+    commentToggle.textContent = '收起留言';
+    commentToggle.setAttribute('aria-expanded','true');
+    commentCount.textContent = String(commentList.querySelectorAll('.comment').length);
+    commentForm.reset();
+    commentMsg.style.display = 'block';
+    showToast('留言已发布');
+  });
+
+  /* 报名表单 */
+  var joinForm = document.getElementById('joinForm');
+  var joinMsg = document.getElementById('joinMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    joinMsg.style.display = 'block';
+    joinForm.reset();
+    showToast('报名已提交');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 分享弹窗 */
+  var shareBtn = document.getElementById('shareBtn');
+  var shareModal = document.getElementById('shareModal');
+  var shareClose = document.getElementById('shareClose');
+  var shareCopy = document.getElementById('shareCopy');
+  var shareUrl = document.getElementById('shareUrl');
+
+  shareBtn.addEventListener('click', function(){
+    shareUrl.textContent = window.location.href;
+    shareModal.classList.add('open');
+    shareCopy.focus();
+  });
+  shareClose.addEventListener('click', function(){
+    shareModal.classList.remove('open');
+  });
+  shareModal.addEventListener('click', function(e){
+    if(e.target === shareModal){ shareModal.classList.remove('open'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ shareModal.classList.remove('open'); }
+  });
+  shareCopy.addEventListener('click', function(){
+    copyText(window.location.href, '页面链接已复制，可粘贴分享');
+  });
+
+  /* 初始化 */
+  applyFilter();
+})();
+</script>
+</body>
+          </html>
